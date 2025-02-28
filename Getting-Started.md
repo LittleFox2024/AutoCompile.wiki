@@ -1,4 +1,4 @@
-# Getting Started
+# Setting Up
 To start, make sure you have met the dependencies.
 
 Windows and Mac Dependencies:
